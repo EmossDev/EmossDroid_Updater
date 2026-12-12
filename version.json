@@ -1,6 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "downloadUrl": "https://raw.githubusercontent.com/EmossDev/EmossDroid_Updater/main/EmossDroid-1.2.apk",
-  "changelog": "• Bordo E uygulama ikonu düzeltildi\n• Güncelleme ve durum yenileme butonları kaldırıldı\n• Durum ve güncelleme kontrolü artık otomatik\n• Arayüz ve kararlılık iyileştirmeleri"
+  "versionCode": 4,
+  "versionName": "2.0",
+  "downloadUrl": "https://raw.githubusercontent.com/EmossDev/EmossDroid_Updater/main/EmossDroid-2.0.apk",
+  "changelog": "• Karşılama komutları kısaltıldı (.hg, .hg-ekle, .hg-list, .hg-sil)\n• Spam ve baskın komutları güncellendi (.spamd, .baskind, .ybaskin, .ybaskind)\n• Baskın ve spam akış hızı 500 ms olarak ayarlandı\n• Baskın ve yanıt baskını hazır satırları güncellendi"
 }
+
