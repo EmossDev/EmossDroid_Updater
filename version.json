@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2.1",
-  "downloadUrl": "https://raw.githubusercontent.com/EmossDev/EmossDroid_Updater/main/EmossDroid-2.1.apk",
-  "changelog": "• Güvenlik geçidi gerçek SQLite veritabanını doğrular\n• PM Guard onay/red kayıtları artık kalıcı\n• .hg / .hg-ekle / .hg-list / .hg-sil komutları\n• 2.0 spam, baskın ve klon özellikleri korunur\n• Ayarlar ve karşılamalar veritabanına kaydedilir"
+  "versionCode": 6,
+  "versionName": "2.2",
+  "downloadUrl": "https://raw.githubusercontent.com/EmossDev/EmossDroid_Updater/main/EmossDroid-2.2.apk",
+  "changelog": "• 3 aşamalı modern güvenlik geçidi\n• Vektör alt menü ikonları ve yeni öne çıkan kartlar\n• UserBot arka planda çalışır; uygulama kapatılınca durur\n• Giriş bildirimleri yeniden gönderilir\n• .canli ve .yardim için 16:9 kapak + modern paneller\n• Spam/baskın 20 ms hız, süresiz mod ve .punch komutu"
 }
